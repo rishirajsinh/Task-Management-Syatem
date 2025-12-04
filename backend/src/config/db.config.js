@@ -9,4 +9,8 @@ exports.ConnectDB = async()=>{
         mongoose.disconnect()
         process.exit(1)
     }
+    } catch (error) {
+        mongoose.disconnect()
+        process.exit(1)
+    }
 }
